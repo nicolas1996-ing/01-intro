@@ -1,3 +1,5 @@
+console.log("archivo app.js editado desde visual studio code")
+
 // Variables
 let nombre = "Juan";
 const edad = 20;
